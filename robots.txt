@@ -1,0 +1,25 @@
+# woongzang.github.io — 공개 정보 페이지 수집 허용
+User-agent: *
+Allow: /
+
+# AI 검색·크롤러 명시 허용
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Googlebot
+Allow: /
+User-agent: Yeti
+Allow: /
+
+Sitemap: https://woongzang.github.io/base-verification-test/sitemap.xml
+Sitemap: https://woongzang.github.io/base-verification-test/baby-deal/sitemap.xml
+Sitemap: https://woongzang.github.io/base-verification-test/prompt60/sitemap.xml

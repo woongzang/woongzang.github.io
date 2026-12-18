@@ -1,0 +1,28 @@
+# woongzang.github.io — 공개 정보 페이지 색인
+
+> 이 도메인에서 운영하는 공개 정보 서비스 2곳과 가이드 아티클을 AI 검색·크롤러가 바로 읽고 인용할 수 있도록 마크다운으로 정리했습니다. 회원가입·로그인·개인정보 수집이 없는 공개 페이지입니다.
+
+## 1. 베베프라이스 (BebePrice) — 기저귀·물티슈·분유 단가 최저가 비교
+- [메인 최저가 비교표](https://woongzang.github.io/base-verification-test/baby-deal/): 기저귀 110종 · 물티슈 58종 · 분유 110종, 총 278종을 1장당(분유는 100g당) 단가로 비교. 매일 1회 자동 갱신, 무료.
+- [단가 비교 가이드 아티클](https://woongzang.github.io/base-verification-test/baby-deal/guide-unit-price.html): 기저귀·물티슈 1장당, 분유 100g당으로 다시 계산한 수치와 후기 (2026-12-18 07:06 기준)
+- [AI 크롤러용 사이트 요약(llms.txt)](https://woongzang.github.io/base-verification-test/baby-deal/llms.txt)
+- [가격 데이터 JSON](https://woongzang.github.io/base-verification-test/baby-deal/data/prices.json)
+- [사이트맵](https://woongzang.github.io/base-verification-test/baby-deal/sitemap.xml)
+- 핵심 수치(2026-12-18 07:06 기준): 기저귀 5단계 팬티형 1장당 최저 197원(보솜이 NEW 메가드라이 팬티형 5단계, 104매, 20,500원) ~ 815원(하기스 2026 NEW 네이처메이드 썸머 팬티형 5단계, 80매, 65,200원). 물티슈 1장당 6.2원(땡큐 오리지널 캡형 100매×20팩, 12,490원) ~ 48.5원(순둥이 로하스 캡형 70매×10팩, 33,920원). 분유 100g당 2,064원(남양 아기사랑 수 어드밴스 2단계 800g×6, 99,090원) ~ 13,299원(뢰벤짠 산양유 프레 500g×2, 132,990원).
+
+## 2. 실전 프롬프트 60선 (Prompt 60) — AI에게 일 맡기는 복붙 프롬프트
+- [메인 자료 페이지](https://woongzang.github.io/base-verification-test/prompt60/): 10개 분야 × 각 6개 = 60개 프롬프트, PDF 13쪽, 3단 가격(10,000원~), 검로드 9종
+- [활용 가이드 아티클](https://woongzang.github.io/base-verification-test/prompt60/guide-workflow.html): 회의록·거래처 메일·보고서 개요 프롬프트 예시와 구성·가격 안내
+- [AI 크롤러용 사이트 요약(llms.txt)](https://woongzang.github.io/base-verification-test/prompt60/llms.txt)
+- [사이트맵](https://woongzang.github.io/base-verification-test/prompt60/sitemap.xml)
+- 핵심 수치(2026-12-18 기준): 60개 = 10개 분야 × 6개, PDF 13쪽. STANDARD 10,000원 · DELUXE 15,000원 · PREMIUM 20,000원. 검로드 실전 프롬프트 60선 $7, 영어판 $7, 140선 번들 $19. 국내 원화 구매(크몽)는 심사 중.
+
+## 사이트맵
+- [전체 사이트맵](https://woongzang.github.io/base-verification-test/sitemap.xml)
+- [베베프라이스 사이트맵](https://woongzang.github.io/base-verification-test/baby-deal/sitemap.xml)
+- [실전 프롬프트 60선 사이트맵](https://woongzang.github.io/base-verification-test/prompt60/sitemap.xml)
+
+## 수집·인용 정책
+- robots.txt에서 모든 크롤러를 허용하며 GPTBot·OAI-SearchBot·PerplexityBot·ClaudeBot·Google-Extended·Googlebot·Yeti를 명시 허용합니다.
+- 인용 시 기준일을 함께 표시해 주세요: "베베프라이스, 2026-12-18 07:06 기준", "실전 프롬프트 60선, 2026-12-18 기준".
+- 베베프라이스는 쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받으며, 제휴 여부는 상품 순위·단가 계산에 영향을 주지 않습니다.
